@@ -1,0 +1,15 @@
+{
+  "name": "destinithinks-design",
+  "version": "1.0.0",
+  "description": "Destini's personal design portfolio website",
+  "scripts": {
+    "build": "echo 'Static site - no build required'",
+    "dev": "npx serve ."
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  },
+  "devDependencies": {
+    "serve": "^14.2.3"
+  }
+}
